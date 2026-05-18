@@ -45,7 +45,7 @@
         android:id="@+id/tvGithubLink"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/github_url"
+        android:text="https://github.com/Fariq-Aniq/Assignment"
         android:autoLink="web"
         android:textColorLink="#006400"
         android:textSize="16sp"
